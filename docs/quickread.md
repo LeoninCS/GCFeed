@@ -65,6 +65,8 @@ Config -> DB/Redis/RabbitMQ/JWT -> Repository -> Service -> Handler -> Router
 
 ## 4. 按请求链路读代码
 
+这部分的导读可见` docs\flows`
+
 ### 4.1 注册登录链路
 
 先读账户模块，它最简单，适合熟悉分层方式。
